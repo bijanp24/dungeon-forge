@@ -1,0 +1,16 @@
+{
+  "name": "dungeon-forge",
+  "private": true,
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev:cli": "pnpm --filter @dungeon-forge/cli dev",
+    "dev:web": "pnpm --filter @dungeon-forge/web dev",
+    "clean": "pnpm -r exec rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
+}

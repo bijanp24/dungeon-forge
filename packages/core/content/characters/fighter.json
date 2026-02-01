@@ -1,0 +1,34 @@
+{
+  "id": "fighter-1",
+  "name": "Thorin",
+  "characterClass": "Fighter",
+  "level": 3,
+  "abilities": {
+    "strength": 16,
+    "dexterity": 12,
+    "constitution": 14,
+    "intelligence": 10,
+    "wisdom": 11,
+    "charisma": 8
+  },
+  "maxHp": 28,
+  "ac": 16,
+  "inventory": [
+    {
+      "name": "Longsword",
+      "type": "weapon",
+      "damage": "1d8+3",
+      "damageType": "slashing",
+      "attackBonus": 5
+    },
+    {
+      "name": "Chain Mail",
+      "type": "armor",
+      "acBonus": 6
+    },
+    {
+      "name": "Healing Potion",
+      "type": "potion"
+    }
+  ]
+}

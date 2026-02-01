@@ -1,0 +1,20 @@
+{
+  "id": "skeleton-1",
+  "name": "Skeleton",
+  "type": "undead",
+  "challengeRating": 0.25,
+  "abilities": {
+    "strength": 10,
+    "dexterity": 14,
+    "constitution": 15,
+    "intelligence": 6,
+    "wisdom": 8,
+    "charisma": 5
+  },
+  "maxHp": 13,
+  "ac": 13,
+  "attackBonus": 4,
+  "damage": "1d6+2",
+  "damageType": "piercing",
+  "aiHint": "patrol"
+}

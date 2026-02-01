@@ -1,0 +1,30 @@
+{
+  "id": "wizard-1",
+  "name": "Elara",
+  "characterClass": "Wizard",
+  "level": 3,
+  "abilities": {
+    "strength": 8,
+    "dexterity": 14,
+    "constitution": 12,
+    "intelligence": 17,
+    "wisdom": 13,
+    "charisma": 10
+  },
+  "maxHp": 18,
+  "ac": 12,
+  "inventory": [
+    {
+      "name": "Quarterstaff",
+      "type": "weapon",
+      "damage": "1d6",
+      "damageType": "bludgeoning",
+      "attackBonus": 1
+    },
+    {
+      "name": "Robe",
+      "type": "armor",
+      "acBonus": 0
+    }
+  ]
+}

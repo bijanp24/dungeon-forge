@@ -1,0 +1,20 @@
+{
+  "name": "@dungeon-forge/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "dungeon-forge": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@dungeon-forge/core": "workspace:*"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
